@@ -1,4 +1,4 @@
-name: AyazEda TV V4 ULTRA
+name: AyazEda TV V4 ULTRA v2
 'on':
   workflow_dispatch: null
   push:
